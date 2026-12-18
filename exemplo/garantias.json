@@ -1,0 +1,33 @@
+{
+  "reference_date": "2026-12-18",
+  "items": [
+    {
+      "product": "Notebook Pro 14",
+      "brand": "ExampleTech",
+      "purchase": "2025-06-10",
+      "warranty_months": 24,
+      "serial": "NB-001"
+    },
+    {
+      "product": "Washer W9",
+      "brand": "ExampleHome",
+      "purchase": "2024-12-28",
+      "warranty_months": 24,
+      "serial": "WS-778"
+    },
+    {
+      "product": "Phone P12",
+      "brand": "ExampleMobile",
+      "purchase": "2024-01-15",
+      "warranty_months": 12,
+      "serial": "PH-310"
+    },
+    {
+      "product": "Fridge F4",
+      "brand": "ExampleHome",
+      "purchase": "2026-03-01",
+      "warranty_months": 36,
+      "serial": "FR-552"
+    }
+  ]
+}
